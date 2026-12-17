@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaik Mashrun Sabi</title>
+<meta name="claude:search" content="A personal portfolio website for a backend software engineer. It shows a drawn diagram of a payments backend, work experience, projects, skills, education and contact links. Clean white page with sans-serif type, blue accents and a dark version at night. Also known as a developer portfolio, personal site or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8ebf1);--mute:light-dark(#545b68,#9aa3b2);--line:light-dark(#dfe2e8,#272c36);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6cb4ff);--soft:light-dark(#f3f6fa,#161b23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.1;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+a{color:var(--blue)}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-weight:700;font-size:18px;margin-right:auto;white-space:nowrap}
+nav .scroll{display:flex;gap:18px}
+nav .scroll a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0;white-space:nowrap}
+nav .scroll a:hover{color:var(--blue)}
+@media(max-width:640px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>Shaik Mashrun Sabi</b><div class="scroll"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,64px);margin:8px 0 14px}
+.role{font-size:19px;color:var(--blue);font-weight:600;margin:0}
+.hero p.lead{color:var(--mute);max-width:34em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:600 16px Inter,system-ui,sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}:root[data-theme=dark] .btn.main{color:#0f1217}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts div{font-size:14px;color:var(--mute)}
+.facts strong{display:block;font-size:30px;color:var(--ink);line-height:1.1}
+figure{margin:0}
+.plate{width:100%;height:auto;display:block}
+.plate text{font-family:Inter,system-ui,sans-serif;fill:var(--ink)}
+.plate .m{fill:var(--mute)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <p class="role">Backend software engineer · Hyderabad, India</p>
+    <h1>Shaik Mashrun Sabi</h1>
+    <p class="lead">Backend engineer with 3 years of experience building production systems for a live POS and payments platform. I design REST APIs, authentication flows and data pipelines in Python, Node.js and PHP on AWS, with a focus on reliability and data accuracy.</p>
+    <div class="cta"><a class="btn main" href="#contact">Get in touch</a><a class="btn" href="https://linkedin.com/in/mashrun-sabi-shaik-572031244">LinkedIn</a><a class="btn" href="https://github.com/N181143">GitHub</a></div>
+    <div class="facts">
+      <div><strong>3 yrs</strong>production backend</div>
+      <div><strong>Python · Node · PHP</strong>on MongoDB &amp; MySQL</div>
+      <div><strong>AWS</strong>Lambda, SQS, Cognito</div>
+    </div>
+  </div>
+  <figure>
+    <svg class="plate" viewBox="0 0 600 470" role="img" aria-label="Diagram of a POS payments backend: terminals send bills through an authenticated API to a queue and databases, with monitoring">
+      <defs>
+        <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d6fb8"/><stop offset="1" stop-color="#0b4f8a"/></linearGradient>
+        <linearGradient id="api" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7263d"/><stop offset="1" stop-color="#a50f1b"/></linearGradient>
+        <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
+      </defs>
+      <rect x="6" y="6" width="588" height="458" rx="20" fill="var(--soft)"/>
+      <!-- grid -->
+      <g stroke="var(--line)" stroke-width="1">
+        <path d="M6 96H594M6 186H594M6 276H594M6 366H594M126 6V464M246 6V464M366 6V464M486 6V464"/>
+      </g>
+      <!-- POS terminals -->
+      <g>
+        <ellipse cx="92" cy="292" rx="62" ry="8" fill="#000" opacity=".12"/>
+        <path d="M44 196h92l10 92H34z" fill="#2a3140"/>
+        <path d="M44 196h92l2 14H42z" fill="#3b4456"/>
+        <rect x="50" y="138" width="80" height="62" rx="6" fill="#1a1f29"/>
+        <rect x="56" y="144" width="68" height="48" rx="3" fill="url(#scr)"/>
+        <path d="M62 156h30M62 166h44M62 176h24" stroke="#cfe6ff" stroke-width="3" stroke-linecap="round"/>
+        <g fill="#59647a"><rect x="52" y="222" width="18" height="10" rx="2"/><rect x="76" y="222" width="18" height="10" rx="2"/><rect x="100" y="222" width="18" height="10" rx="2"/><rect x="52" y="240" width="18" height="10" rx="2"/><rect x="76" y="240" width="18" height="10" rx="2"/><rect x="100" y="240" width="18" height="10" rx="2"/></g>
+        <rect x="124" y="222" width="16" height="28" rx="2" fill="#c1121f"/>
+        <path d="M60 128h60v12H60z" fill="#f4f4f2"/><path d="M66 104h48v26H66z" fill="#fff" stroke="#d5d8de"/>
+        <path d="M72 112h28M72 120h20" stroke="#9aa3b2" stroke-width="2"/>
+      </g>
+      <!-- lock / auth -->
+      <g>
+        <path d="M262 64a18 18 0 0 1 36 0v14h-8V64a10 10 0 0 0-20 0v14h-8z" fill="var(--mute)"/>
+        <rect x="252" y="76" width="56" height="44" rx="8" fill="var(--blue)"/>
+        <circle cx="280" cy="94" r="6" fill="#fff"/><rect x="278" y="96" width="4" height="12" rx="2" fill="#fff"/>
+      </g>
+      <!-- API core -->
+      <g>
+        <ellipse cx="282" cy="272" rx="70" ry="10" fill="#000" opacity=".12"/>
+        <rect x="218" y="170" width="128" height="96" rx="14" fill="url(#api)"/>
+        <rect x="218" y="170" width="128" height="10" rx="5" fill="#ff6b77" opacity=".5"/>
+        <text x="282" y="216" text-anchor="middle" font-size="22" font-weight="700" style="fill:#fff">REST API</text>
+        <text x="282" y="240" text-anchor="middle" font-size="13" style="fill:#ffe1e3">Python · PHP · Node</text>
+      </g>
+      <!-- queue -->
+      <g>
+        <rect x="402" y="96" width="150" height="40" rx="8" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>
+        <g fill="var(--blue)"><rect x="414" y="106" width="22" height="20" rx="3"/><rect x="442" y="106" width="22" height="20" rx="3" opacity=".8"/><rect x="470" y="106" width="22" height="20" rx="3" opacity=".6"/><rect x="498" y="106" width="22" height="20" rx="3" opacity=".4"/><rect x="526" y="106" width="14" height="20" rx="3" opacity=".25"/></g>
+      </g>
+      <!-- databases -->
+      <g>
+        <ellipse cx="478" cy="330" rx="68" ry="9" fill="#000" opacity=".12"/>
+        <path d="M424 222v92c0 9 24 16 54 16s54-7 54-16v-92z" fill="#0b4f8a"/>
+        <path d="M424 222v92c0 9 24 16 54 16v-108z" fill="#1d6fb8"/>
+        <ellipse cx="478" cy="222" rx="54" ry="16" fill="#4d93d6"/>
+        <path d="M424 254c0 9 24 16 54 16s54-7 54-16M424 286c0 9 24 16 54 16s54-7 54-16" fill="none" stroke="#08355e" stroke-width="2"/>
+      </g>
+      <!-- monitor -->
+      <g>
+        <rect x="236" y="356" width="104" height="66" rx="6" fill="#1a1f29"/>
+        <rect x="242" y="362" width="92" height="50" rx="3" fill="#0f1420"/>
+        <path d="M248 400l14-12 12 8 14-20 14 10 12-14 14 8" fill="none" stroke="#ff5a63" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="280" y="422" width="16" height="12" fill="#2a3140"/><rect x="266" y="432" width="44" height="6" rx="3" fill="#2a3140"/>
+      </g>
+      <!-- flows -->
+      <g fill="none" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#ar)">
+        <path d="M150 218C180 218 190 218 212 218"/>
+        <path d="M280 124V164"/>
+        <path d="M346 196C380 196 390 120 398 118"/>
+        <path d="M346 240C376 240 396 260 418 262"/>
+        <path d="M282 270V350" stroke-dasharray="5 5"/>
+      </g>
+      <!-- callouts -->
+      <g font-size="14">
+        <text x="20" y="34" font-size="13" class="m">Systems I build and run</text>
+        <text x="320" y="58" font-weight="600">TOTP + Cognito</text><text x="320" y="76" class="m">secure device login</text>
+        <text x="412" y="160" font-weight="600">SQS queue</text><text x="412" y="178" class="m">async stock updates</text>
+        <text x="420" y="362" font-weight="600">MongoDB · MySQL</text><text x="420" y="380" class="m">bills, stock, GST data</text>
+        <text x="352" y="398" font-weight="600">Grafana</text><text x="352" y="416" class="m">health checks</text>
+        <text x="26" y="320" font-weight="600">POS terminals</text><text x="26" y="338" class="m">online or offline</text>
+      </g>
+    </svg>
+  </figure>
+</div></header>
+
+<style>
+.work{background:var(--soft)}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(16px,4vw,56px);padding:30px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job h3{font-size:24px}
+.job .when{color:var(--mute);font-size:15px;margin:8px 0 0}
+.job .co{color:var(--blue);font-weight:600;font-size:15px;margin:6px 0 0}
+.wins{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px 32px}
+.wins li b{display:block;font-size:17px;margin-bottom:4px}
+.wins li span{color:var(--mute);font-size:16px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work"><div class="wrap">
+  <h2>Experience</h2>
+  <div id="jobs"></div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--bg)}
+.card h3{font-size:26px;margin-bottom:10px}
+.stack-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.stack-tags li{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--blue);font-weight:600}
+.card ul.pts{margin:0;padding-left:20px;color:var(--mute)}
+.card ul.pts li{margin-bottom:6px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 0;font-size:14px;font-weight:600}
+.flow span{padding:6px 10px;border-radius:8px;background:var(--soft);color:var(--blue);border:1px solid var(--line)}
+.flow i{font-style:normal;color:var(--mute)}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="proj">
+    <article class="card">
+      <h3>Serverless inventory &amp; billing API</h3>
+      <ul class="stack-tags"><li>Node.js</li><li>Express</li><li>AWS Lambda</li><li>API Gateway</li><li>DynamoDB</li><li>SQS</li><li>React</li></ul>
+      <ul class="pts">
+        <li>REST API for products, stock and invoices, running as Lambda functions behind API Gateway, with JWT auth and input validation.</li>
+        <li>Stock updates processed asynchronously through SQS, with CloudWatch logs and error alerts.</li>
+        <li>React dashboard (hooks, axios) to create invoices and watch live stock levels.</li>
+      </ul>
+      <div class="flow"><span>React</span><i>→</i><span>API Gateway</span><i>→</i><span>Lambda</span><i>→</i><span>SQS</span><i>→</i><span>DynamoDB</span></div>
+    </article>
+    <article class="card">
+      <h3>Medical image deep learning</h3>
+      <ul class="stack-tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>CNN</li><li>U-Net</li></ul>
+      <ul class="pts">
+        <li>CNN skin-cancer classifier trained on the HAM10000 dataset.</li>
+        <li>U-Net model for liver segmentation on DICOM scans.</li>
+        <li>Owned the full pipeline: preprocessing, training and evaluation.</li>
+      </ul>
+      <div class="flow"><span>DICOM / images</span><i>→</i><span>Preprocess</span><i>→</i><span>Train</span><i>→</i><span>Evaluate</span></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.skills{background:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 40px}
+.sk h3{font-size:18px;color:var(--blue);margin-bottom:10px}
+.sk ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{font-size:15px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.edu h3{font-size:26px}
+.edu p{margin:8px 0 0;color:var(--mute)}
+.gpa{font-size:clamp(48px,7vw,80px);font-weight:700;color:var(--blue);line-height:1}
+.gpa small{font-size:18px;color:var(--mute);font-weight:400}
+@media(max-width:600px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="edu">
+    <div>
+      <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+      <p>RGUKT, Nuzvid · Jun 2020 – Apr 2024 · Dean's List</p>
+      <p>Coursework: Algorithms, Artificial Intelligence, Digital Logic Design</p>
+    </div>
+    <div class="gpa">8.3<small> / 10 GPA</small></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--blue);color:#fff}
+:root[data-theme=dark] .contact{background:#0b2f52}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .contact{background:#0b2f52}}
+.contact h2{color:#fff}
+.contact p{max-width:36em;margin:0 0 28px;color:#dbe9f7}
+.ways{display:flex;flex-wrap:wrap;gap:14px}
+.ways a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:#fff;color:#0b4f8a;font-weight:600;text-decoration:none}
+.ways a.alt{background:transparent;color:#fff;border:1.5px solid #fff}
+.ways button{min-height:48px;padding:0 22px;border-radius:999px;background:transparent;color:#fff;border:1.5px solid #fff;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.mail{margin-top:18px;font-size:15px;color:#dbe9f7}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>Open to backend engineering roles working on APIs, payments, cloud and data-heavy systems. The best way to reach me is email or LinkedIn.</p>
+  <div class="ways">
+    <a href="mailto:mashrunshaik786@gmail.com">Email me</a>
+    <button type="button" id="copy">Copy email</button>
+    <a class="alt" href="https://linkedin.com/in/mashrun-sabi-shaik-572031244">LinkedIn</a>
+    <a class="alt" href="https://github.com/N181143">GitHub</a>
+  </div>
+  <p class="mail">mashrunshaik786@gmail.com</p>
+</div></section>
+<footer><div class="wrap">© 2026 Shaik Mashrun Sabi · Hyderabad, India</div></footer>
+
+<script>
+{
+const jobs=[
+ {t:'Software Analyst Trainee (Backend)',co:'Nukkad Shops Pvt Ltd · Hyderabad',when:'Jul 2024 – Present',w:[
+  ['REST APIs for live POS devices','Built and maintain GET/POST/PUT/PATCH/DELETE APIs in Python and PHP (Yii) on MongoDB for a live billing and payments platform.'],
+  ['Virtual terminal service','Decoupled billing sequences from device MAC addresses, eliminating missing bills and invoice-number gaps across terminals.'],
+  ['Secure device launcher','TOTP-based login and token sessions on AWS Cognito user pools, blocking unauthorized device access.'],
+  ['Offline login','Local auth caching with later sync, so billing keeps running through network outages.'],
+  ['Bulk breakdown (repack)','Backend for inventory deduction and stock reconciliation across pack levels at product creation and billing.'],
+  ['Sinch WhatsApp integration','Integrated the Sinch WhatsApp Business API into the POS platform so merchants can message their customers on WhatsApp.'],
+  ['Automated GST reports','HSN-wise B2B/B2C sales reports as scheduled jobs, giving merchants accurate, audit-ready tax data.'],
+  ['Docker + Grafana monitoring','Containerized daily automation jobs with health checks and database dashboards, catching failures before they reach reporting.']]},
+ {t:'Software Engineering Intern',co:'Nukkad Shops Pvt Ltd · Hyderabad',when:'Jan 2024 – Jul 2024',w:[
+  ['Data-sync root causes','Traced mismatches between POS terminals and the central server with MongoDB/MySQL queries and CloudWatch logs, and fixed them.'],
+  ['Production hot-fixes','Debugged and patched POS web modules in PHP and JavaScript, tracking releases in Jira.'],
+  ['API endpoints','Built and integrated REST endpoints across PHP (Yii), MongoDB and MySQL.']]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div><h3>${j.t}</h3><p class="co">${j.co}</p><p class="when">${j.when}</p></div><ul class="wins">${j.w.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('')}</ul></div>`).join('');
+const sk=[
+ ['Languages',['Python','JavaScript','Node.js','PHP','SQL']],
+ ['Backend',['REST API design','Express.js','Yii (PHP)','JWT','OAuth 2.0','TOTP','Session management','Data validation','Async processing','Third-party API integration']],
+ ['Integrations',['Sinch WhatsApp Business API','AWS Cognito']],
+ ['Databases',['MongoDB','MySQL','DynamoDB (basics)','Query optimization','Schema design']],
+ ['Cloud (AWS)',['Lambda','API Gateway','S3','SQS','Cognito','CloudWatch','IAM basics']],
+ ['DevOps & monitoring',['Docker','Git / GitHub','CI/CD','Linux','Grafana','Alerting','Log analysis']],
+ ['AI-assisted development',['Claude','ChatGPT','Atlassian Rovo','OpenAI API','Anthropic SDK']],
+ ['Frontend & tools',['React','HTML','CSS','Postman','Jira','Confluence']]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${h.replace('&','&amp;')}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const c=document.getElementById('copy');
+c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mashrunshaik786@gmail.com');c.textContent='Copied'}catch(e){c.textContent='Copy failed, see below'}setTimeout(()=>c.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>
